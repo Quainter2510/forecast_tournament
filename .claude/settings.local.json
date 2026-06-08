@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"c:\\\\Users\\\\5252P\\\\Documents\\\\forecast_tournament\\\\backend\\\\app\\\\models\" \"c:\\\\Users\\\\5252P\\\\Documents\\\\forecast_tournament\\\\backend\\\\app\\\\schemas\" \"c:\\\\Users\\\\5252P\\\\Documents\\\\forecast_tournament\\\\backend\\\\app\\\\routers\" \"c:\\\\Users\\\\5252P\\\\Documents\\\\forecast_tournament\\\\backend\\\\app\\\\services\\\\oauth\" \"c:\\\\Users\\\\5252P\\\\Documents\\\\forecast_tournament\\\\backend\\\\alembic\\\\versions\" \"c:\\\\Users\\\\5252P\\\\Documents\\\\forecast_tournament\\\\backend\\\\tests\" \"c:\\\\Users\\\\5252P\\\\Documents\\\\forecast_tournament\\\\backend\\\\scripts\" \"c:\\\\Users\\\\5252P\\\\Documents\\\\forecast_tournament\\\\frontend\\\\src\")",
+      "Bash(python -c \"import ast, sys, os; errors=[]; [errors.append\\(\\(f, str\\(e\\)\\)\\) for f in __import__\\('glob'\\).glob\\('app/**/*.py', recursive=True\\) for e in [None] if \\(lambda: ast.parse\\(open\\(f\\).read\\(\\)\\)\\)\\(\\) or False] or print\\('All files parse OK'\\)\")",
+      "Bash(python -m py_compile app/config.py app/database.py app/dependencies.py app/main.py app/models/user.py app/models/tournament.py app/models/match.py app/models/prediction.py app/routers/auth.py app/routers/matches.py app/routers/predictions.py app/routers/special.py app/routers/leaderboard.py app/routers/admin.py app/services/jwt.py app/services/scoring.py app/services/redis.py app/services/oauth/yandex.py app/services/oauth/vk.py app/services/oauth/telegram.py app/schemas/auth.py app/schemas/match.py app/schemas/prediction.py app/schemas/leaderboard.py)",
+      "Bash(npm --version)",
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\5252P\\Documents\\forecast_tournament\\backend\\app"
+    ]
+  }
+}
